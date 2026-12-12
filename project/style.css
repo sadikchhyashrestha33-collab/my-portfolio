@@ -31,6 +31,7 @@ body {
     padding: 20px;
     text-align: center;
     border: 1px solid black;
+    border-radius: 12px;
 }
 
 .logo {
@@ -93,6 +94,22 @@ nav a:hover {
     text-align: center;
     padding: 30px;
 }
+#menu {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: lightgrey;
+}
+
+.menu-title {
+    text-align: center;
+    color: #8b3a1a;
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
 
 .grid-item img {
   width: 100%;
@@ -128,6 +145,7 @@ nav a:hover {
   height: 180px;
   object-fit: cover;
   border-radius: 10px;
+  display:block;
   }
   .menu-card h3 {
     color: whitesmoke;
